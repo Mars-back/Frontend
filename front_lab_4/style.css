@@ -1,0 +1,18 @@
+#film1,
+.film2 {
+    cursor: pointer;
+}
+
+.color-one {
+    background-color: blue;
+    color: white;
+}
+
+.color-two {
+    background-color: yellow;
+    color: black;
+}
+
+button {
+    cursor: pointer;
+}
