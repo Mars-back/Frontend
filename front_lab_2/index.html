@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Місюрко М. В., ІО-44, ЛР №2, Варіант 8</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        table {
+            width: 800px;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        td {
+            border: 1px solid black;
+            height: 45px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        tr:nth-child(1) {
+            background-color: #088f8f;
+            color: #000000;
+        }
+
+        tr:nth-child(2) {
+            background-color: #f5f508;
+            color: #000000;
+        }
+
+        tr:nth-child(1):hover {
+            background-color: #000000;
+            color: #088f8f;
+        }
+
+        tr:nth-child(2):hover {
+            background-color: #000000;
+            color: #f5f508;
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <colgroup>
+            <col style="width: 12.5%">
+            <col style="width: 12.5%">
+            <col style="width: 25%">
+            <col style="width: 25%">
+            <col style="width: 25%">
+        </colgroup>
+
+        <tr>
+            <td></td>
+            <td></td>
+            <td rowspan="2">Місюрко</td>
+            <td>Мар'ян</td>
+            <td rowspan="2">Васильович</td>
+        </tr>
+
+        <tr>
+            <td colspan="2">ІО-44</td>
+            <td>ЛР №2, Варіант 8</td>
+        </tr>
+
+        <tr>
+            <td colspan="2"></td>
+            <td colspan="3"></td>
+        </tr>
+    </table>
+
+    <div class="figure position">
+        <div class="square first"></div>
+        <div class="square second"></div>
+    </div>
+
+    <div class="figure transform">
+        <div class="square first"></div>
+        <div class="square second"></div>
+    </div>
+</body>
+</html>
