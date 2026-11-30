@@ -1,0 +1,39 @@
+#film1,
+#film2 {
+    cursor: pointer;
+}
+
+.color-one {
+    background-color: blue;
+    color: white;
+}
+
+.color-two {
+    background-color: yellow;
+    color: black;
+}
+
+button {
+    cursor: pointer;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 640px;
+}
+
+.goods-card {
+    width: 200px;
+}
+
+.goods-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.goods-card h3 {
+    color: #2980b9;
+}
